@@ -1,6 +1,10 @@
 import { aboutPage } from "./documents/aboutPage";
 import { eventsPage } from "./documents/eventsPage";
+import getInvolvedPage from "./documents/getInvolvedPage";
 import { homePage } from "./documents/homePage";
+import inviteSomeonePage from "./documents/inviteSomeonePage";
+import joinFellowshipCenterPage from "./documents/joinFellowshipCenterPage";
+import joinTeamPage from "./documents/joinTeamPage";
 import { sermonsPage } from "./documents/sermonsPage";
 import { ministersSection } from "./objects/aboutObject/ministersSection";
 import { whoWeAreSectionAbout } from "./objects/aboutObject/whoWeAreSectionAbout";
@@ -28,6 +32,10 @@ export const schemaTypes = [
     aboutPage,
     sermonsPage,
     eventsPage,
+    inviteSomeonePage,
+    joinTeamPage,
+    joinFellowshipCenterPage,
+    getInvolvedPage,
     heroSection,
     welcomeSection,
     valueSection,
